@@ -1,4 +1,4 @@
 "# AWSTestRep1"
 
-https://github.com/shamsArefin/AWSTestRep1.git
+https://github.com/shamsArefin/aws-website1
 
